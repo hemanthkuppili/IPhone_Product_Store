@@ -1,74 +1,322 @@
-<<<<<<< HEAD
-# NEXORA — Premium iPhone Storefront & Store Management System
+# NEXORA – Premium iPhone Storefront & Store Management System
 
-NEXORA is a complete frontend React + Vite e-commerce storefront and store administration console built as an interactive portfolio demonstration. It persists state locally in browser `LocalStorage` without a backend or database.
+**NEXORA** is a premium iPhone e-commerce storefront and store management system built using React and Vite. It provides a modern shopping experience for customers and a dedicated administration dashboard for managing products, inventory, orders, customers, sales and store operations.
 
-## Tech Stack
-- React 18 + Vite 5
-- React Router DOM v6
-- Framer Motion (UI animations, page transitions, confetti, drawers, parallax)
-- Lucide React icons
-- Recharts (interactive revenue, model, storage & status charts)
-- Context API + LocalStorage persistence
+The project demonstrates a complete frontend e-commerce workflow with interactive UI components, responsive layouts, animations, analytics and browser-based data persistence using LocalStorage.
 
-## Installation & Running Locally
+---
+
+## ✨ Key Highlights
+
+- Premium, responsive iPhone shopping experience.
+- Interactive product galleries with multiple viewing angles.
+- Customer authentication and account management.
+- Shopping cart and wishlist functionality.
+- Simulated checkout and order tracking.
+- Dedicated admin dashboard.
+- Product and inventory management.
+- Sales analytics and reporting.
+- LocalStorage-based data persistence.
+- Smooth animations and modern UI design.
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|---|---|
+| React 18 | Frontend development |
+| Vite 5 | Development server and build tool |
+| JavaScript | Application logic |
+| React Router DOM | Navigation and routing |
+| Framer Motion | Animations and transitions |
+| Context API | Global state management |
+| LocalStorage | Browser-based data persistence |
+| Lucide React | Icons |
+| Recharts | Dashboard charts and analytics |
+| CSS3 | Styling and responsive layouts |
+
+## 🚀 Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+- Git
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd NEXORA
+```
+
+### 3. Install Dependencies
+
 ```bash
 npm install
+```
+
+### 4. Start the Development Server
+
+```bash
 npm run dev
 ```
 
-Build for production:
+Open the local URL displayed in your terminal to access the application.
+
+### 5. Build for Production
+
 ```bash
 npm run build
+```
+
+To preview the production build:
+
+```bash
 npm run preview
 ```
 
-## Demo Accounts
-Configured in `src/config/storeConfig.js`:
+---
 
-- **Customer Demo:** `demo@nexora.test` / `demo123`
-- **Store Admin Demo:** `admin@nexora.test` / `admin123`
+## 🛍️ Customer Storefront Features
 
-You can also register new customer accounts or reset a demo password via the Forgot Password simulation.
+### Homepage
+- Premium animated hero section.
+- Featured iPhone collections.
+- New Arrivals and Best Sellers.
+- Special Offers and promotional sections.
+- Product category navigation.
+- Product comparison section.
+- Accessories showcase.
+- Why Shop With Us section.
+- Customer testimonials.
+- Newsletter subscription UI.
 
-## Demo Coupons
-- `NEXORA5` — 5% off (no minimum order)
-- `IPHONE10` — 10% off (min order ₹75,000, max discount ₹15,000)
-- `FLAT3000` — ₹3,000 flat off (min order ₹50,000)
+### Product Catalogue
+- Product search.
+- Price range filtering.
+- Storage and colour filters.
+- iPhone series filtering.
+- Availability and condition filters.
+- Discount filtering.
+- Product sorting.
 
-## Implemented Features
-### Customer Storefront
-- Animated hero with model & finish switching, scroll progress indicator, showcase tabs (Featured, New Arrivals, Best Sellers, Special Offers), category cards, comparison banner, accessories, Why Shop With Us, customer reviews, newsletter, and footer.
-- Shop page with search, price range, storage, colour, series, availability, condition (New / Refurbished / Used), discount filter, and sorting.
-- Product Details page with studio photography across angles (Back, Front, Side, Camera, 360°), hover zoom, full-screen preview, colour & storage variant pricing, PIN delivery check, inline quick comparison, FAQs, and customer review submission.
-- Guest-friendly Cart, Mini-Cart Drawer, Quick View Modal, and Wishlist with automatic cart & wishlist merging upon login/registration.
-- Checkout simulation (saved/new addresses, delivery options, gift message, order notes, simulated UPI/Card/Net Banking/COD, duplicate-order guard, payment animation) and celebratory Order Success screen with confetti.
-- Customer Profile & Order Tracking (7-stage order progress, cancellation before dispatch, return requests, reorder, loyalty points, notifications, profile avatar & password change, printable A4 invoices).
-- About Us brand story page and Contact Us page.
+### Product Details
+- Multiple product viewing angles.
+- Interactive product image gallery.
+- Full-screen image preview.
+- Image zoom functionality.
+- Colour and storage selection.
+- Variant-based pricing.
+- Delivery PIN code checker.
+- Product comparison.
+- Frequently Asked Questions.
+- Customer reviews.
 
-### Admin Store Management
-- Separate Admin Login and collapsible sidebar dashboard with real-time KPIs and Recharts analytics (Daily, Weekly, Monthly, Yearly, Model, Storage, Status Distribution).
-- Product CRUD (Add, Edit, Duplicate, Delete, Enable/Disable, Featured toggle, custom image upload & preview, missing-image detector).
-- Inventory & Fictional IMEI/Serial Register (available/sold/reserved tracking, stock adjustment history, duplicate IMEI prevention, assigning fictional IMEIs to orders).
-- Order Management (full 11-status workflow, delivery partner assignment, return approval/rejection, CSV export, automatic customer notifications).
-- Customer Management (search, spending & order history, block/unblock accounts).
-- Sales Reports (filters, GST/discount totals, CSV export, print), Coupons, Categories (reorder/rename/add/remove), Employees Directory, Store Settings, and Activity Notifications.
+### Shopping Experience
+- Shopping cart.
+- Mini-cart drawer.
+- Wishlist.
+- Quick View modal.
+- Guest-friendly shopping.
+- Automatic cart and wishlist merging after login or registration.
+- Simulated checkout.
+- Multiple delivery options.
+- Saved and new delivery addresses.
+- Simulated payment methods.
+- Order confirmation and success screen.
 
-## Portfolio & Production Limitations
-This is a **frontend-only portfolio project**:
-- **No real payments are processed** (UPI/Card/Net Banking/COD are simulated).
-- **Authentication, passwords, IMEIs, invoices, notifications, emails, and delivery tracking** are browser-local simulations (`nx_*` LocalStorage keys).
-- For production deployment, a real backend API (e.g., Node/PostgreSQL), server-side JWT/OAuth authentication, PCI-compliant payment gateway (Razorpay/Stripe), server-validated inventory transactions, and real transactional email/SMS services are required.
+### Customer Account
+- Customer registration and login.
+- Profile management.
+- Order history.
+- Order tracking with seven progress stages.
+- Order cancellation before dispatch.
+- Return requests.
+- Reordering.
+- Loyalty points.
+- Notifications.
+- Password management.
+- Printable A4 invoices.
 
-## Folder Structure
-- `src/config/` — centralized branding, demo credentials, status flows & payment options
-- `src/utils/` — formatting, CSV export, and form/password validators
-- `src/data/` — product catalogue, verified image mappings, seed orders & records
-- `src/context/` — `StoreContext.jsx` shared state and LocalStorage persistence
-- `src/components/` — reusable UI, Hero, ProductCard, ProductGallery, CartDrawer, AuthModal, ErrorBoundary
-- `src/layouts/` — `CustomerLayout.jsx` and `AdminLayout.jsx`
-- `src/pages/` — Customer pages and `src/pages/admin/` management console pages
-- `src/styles/` — `base.css`, `store.css`, `admin.css`, `upgrades.css`
-=======
-# IPhone_Product_Store
->>>>>>> 0b5521ce5449841130ade1e3f445edf575c2da49
+---
+
+## ⚙️ Admin Store Management Features
+
+NEXORA includes a separate administration console for managing store operations.
+
+### Dashboard & Analytics
+- Real-time dashboard KPIs based on locally stored data.
+- Daily, weekly, monthly and yearly sales analytics.
+- Product and model performance charts.
+- Storage-wise sales analysis.
+- Order status distribution.
+
+### Product Management
+- Add new products.
+- Edit existing products.
+- Duplicate products.
+- Delete products.
+- Enable or disable products.
+- Manage featured products.
+- Upload custom product images.
+- Image preview and missing-image detection.
+
+### Inventory Management
+- Stock management.
+- Fictional IMEI and serial number registration.
+- Available, sold and reserved stock tracking.
+- Stock adjustment history.
+- Duplicate IMEI prevention.
+- IMEI assignment to orders.
+
+### Order Management
+- Complete order management workflow.
+- Eleven order status stages.
+- Delivery partner assignment.
+- Return approval and rejection.
+- CSV export.
+- Customer order notifications.
+
+### Customer Management
+- Customer search.
+- Customer spending history.
+- Order history.
+- Block and unblock customer accounts.
+
+### Additional Administration
+- Sales reports.
+- GST and discount calculations.
+- CSV report export.
+- Coupon management.
+- Category management.
+- Employee directory.
+- Store settings.
+- Activity notifications.
+
+---
+
+## 🎟️ Demo Coupons
+
+The application includes the following sample discount coupons:
+
+| Coupon Code | Discount | Conditions |
+|---|---|---|
+| NEXORA5 | 5% OFF | No minimum order |
+| IPHONE10 | 10% OFF | Minimum ₹75,000; maximum discount ₹15,000 |
+| FLAT3000 | ₹3,000 OFF | Minimum ₹50,000 |
+
+---
+
+## 🏗️ Project Structure
+
+```text
+NEXORA/
+│
+├── public/
+│   └── assets/
+│       └── products/
+│
+├── src/
+│   ├── config/
+│   │   └── Store configuration
+│   │
+│   ├── components/
+│   │   └── Reusable UI components
+│   │
+│   ├── context/
+│   │   └── StoreContext.jsx
+│   │
+│   ├── data/
+│   │   └── Product catalogue and seed data
+│   │
+│   ├── layouts/
+│   │   ├── CustomerLayout.jsx
+│   │   └── AdminLayout.jsx
+│   │
+│   ├── pages/
+│   │   ├── Customer pages
+│   │   └── admin/
+│   │       └── Admin management pages
+│   │
+│   ├── styles/
+│   │   ├── base.css
+│   │   ├── store.css
+│   │   ├── admin.css
+│   │   └── upgrades.css
+│   │
+│   └── utils/
+│       └── Formatting, validation and CSV utilities
+│
+├── package.json
+├── index.html
+└── README.md
+```
+
+---
+
+## 💾 Data Persistence
+
+NEXORA uses the browser's LocalStorage to maintain application data.
+
+The application stores simulated information such as:
+
+- Customer accounts.
+- Product catalogue.
+- Cart and wishlist items.
+- Orders and order history.
+- Inventory records.
+- Store settings.
+- Coupons and notifications.
+
+Data remains available in the same browser until it is cleared or reset.
+
+---
+
+## ⚠️ Project Limitations
+
+NEXORA is a **frontend-only portfolio demonstration project**.
+
+- No real backend or database is connected.
+- Authentication is simulated using browser-side storage.
+- Passwords and account information are not protected by a production authentication server.
+- UPI, Card, Net Banking and COD payments are simulated.
+- IMEI and serial number records are fictional.
+- Delivery tracking and notifications are simulated.
+- Invoices are generated from locally stored information.
+
+### Future Production Enhancements
+
+For real-world deployment, the application can be extended with:
+
+- Node.js and Express.js backend.
+- PostgreSQL or MongoDB database.
+- Secure server-side authentication using JWT or OAuth.
+- Razorpay or Stripe payment gateway integration.
+- Real inventory and order management APIs.
+- Email and SMS notification services.
+- Real delivery tracking integration.
+- Cloud image storage.
+
+---
+
+## 🎯 Project Objective
+
+The objective of NEXORA is to demonstrate practical frontend development skills through a complete e-commerce application.
+
+It combines customer shopping functionality with administrative store management, providing hands-on experience in React development, component architecture, state management, routing, responsive UI design, data persistence and dashboard analytics.
+
+## 👨‍💻 Author
+
+**Kuppili Hemanth**
+- LinkedIn: https://linkedin.com/in/kuppili-hemanth
+
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
+
+**NEXORA – Experience Premium Shopping.**
