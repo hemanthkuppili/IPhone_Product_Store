@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NEXORA — Premium iPhone Storefront & Store Management System
 
 NEXORA is a complete frontend React + Vite e-commerce storefront and store administration console built as an interactive portfolio demonstration. It persists state locally in browser `LocalStorage` without a backend or database.
@@ -68,3 +69,6 @@ This is a **frontend-only portfolio project**:
 - `src/layouts/` — `CustomerLayout.jsx` and `AdminLayout.jsx`
 - `src/pages/` — Customer pages and `src/pages/admin/` management console pages
 - `src/styles/` — `base.css`, `store.css`, `admin.css`, `upgrades.css`
+=======
+# IPhone_Product_Store
+>>>>>>> 0b5521ce5449841130ade1e3f445edf575c2da49
